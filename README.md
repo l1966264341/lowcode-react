@@ -1,6 +1,6 @@
 # mini-react-lowcode
 
-低代码平台（React 版），是 [`../lowcode`](../lowcode)（Vue3 版）的等价重写。
+低代码平台（React 版），是 https://github.com/l1966264341/lowcode （Vue3 版）的等价重写。
 
 技术栈：**React 19 + TypeScript + Vite 8 + antd 6 + zustand 5 + React Router 7**。
 
