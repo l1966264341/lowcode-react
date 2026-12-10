@@ -1,0 +1,10 @@
+.prop-item {
+  margin-bottom: 15px;
+
+  > label {
+    display: block; /* 属性名独占一行 */
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #333;
+  }
+}

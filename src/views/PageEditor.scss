@@ -1,0 +1,43 @@
+.editor {
+  height: 100vh;
+  background: #fff;
+}
+
+.editor-header {
+  height: 60px;
+  line-height: normal;
+  padding: 0 20px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e4e7ed;
+
+  .editor-title {
+    font-size: 18px;
+    margin: 0;
+  }
+  .editor-tools {
+    display: flex;
+    gap: 8px;
+  }
+}
+
+.editor-body {
+  height: calc(100vh - 60px);
+  overflow: auto;
+  background: #fff;
+
+  .editor-aside {
+    padding: 12px;
+    box-sizing: border-box;
+    background: #fff;
+  }
+  .editor-main {
+    // background: #f5f7fa;
+    padding: 16px;
+    border-left: 1px solid #e4e7ed;
+    border-right: 1px solid #e4e7ed;
+    background: #fff;
+  }
+}
